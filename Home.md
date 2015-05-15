@@ -1,8 +1,8 @@
-Welcome to the Jw Player wiki!
+Welcome to the JW Player wiki! 
 
-##Who is this for?
+##Intended Audience
 
-This wiki is for developers looking to find out more about contributing to JW Player. 
+This wiki is for developers looking to find out more about JW Player. We love your feedback so check out our contrib.md for instructions on submitting pull requests. If you are having issues head over to our support articles at [JW Player Support](support.jwplayer.com). 
 
 ##Contents
 GitHub Wiki is not the best at making it easy to create meaningful table of contents. We'll try and keep these links updated!
