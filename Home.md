@@ -10,5 +10,4 @@ GitHub Wiki is not the best at making it easy to create meaningful table of cont
 1. JW Player Overview
 2. Migrating to JW7 from JW6
   1. API Changes
-3. API Documentation
-4. CSS Skinning Guide
+3. CSS Skinning Guide
