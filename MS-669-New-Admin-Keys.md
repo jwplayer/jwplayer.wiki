@@ -5,12 +5,12 @@
 This needs a new user that replaces current _jwpl1_ user with identical access rights.
 
 Used in:
- 1. botr.conf
+ * botr.conf
 
 Used on servers:
- 1. content servers
- 1. sys server
- 1. api servers
+ * content servers
+ * sys server
+ * api servers
 
 ## stats database
 
