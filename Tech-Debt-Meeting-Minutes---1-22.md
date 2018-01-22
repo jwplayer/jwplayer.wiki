@@ -13,6 +13,12 @@ This section should be populated before the date of the meeting. As always, we'l
 * https://github.com/jwplayer/jwplayer/labels/tech-debt
 * https://github.com/jwplayer/jwplayer-commercial/labels/tech-debt
 
+
+- https://github.com/jwplayer/jwplayer/issues/2084
+- https://github.com/jwplayer/jwplayer/issues/2696
+- https://github.com/jwplayer/jwplayer/issues/2204
+- https://github.com/jwplayer/jwplayer/issues/2367
+
 ## Action Items
 We should strive to keep our ideas realistic and actionable. These items can be specific towards the player ( `upgrade to webpack N`) or a general prescription (`read one relevant article per day`).
 
