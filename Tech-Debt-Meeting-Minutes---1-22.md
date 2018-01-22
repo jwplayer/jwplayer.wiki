@@ -19,7 +19,21 @@ This section should be populated before the date of the meeting. As always, we'l
 - https://github.com/jwplayer/jwplayer/issues/2204
 - https://github.com/jwplayer/jwplayer/issues/2367
 
+
+
 ## Action Items
 We should strive to keep our ideas realistic and actionable. These items can be specific towards the player ( `upgrade to webpack N`) or a general prescription (`read one relevant article per day`).
+
+- Update documentation on how to build & run the debug Player (john)
+- Cull old documentation & charts (evol)
+- Update jobs/docs to reflect JW8 (or new name) instead of JW7 (?)
+- Update release process docs with `preparerelease` steps (evol)
+- Related: refactor state update method to reduce `if` nesting - (link ticket here pls) (karim)
+- Greenkeeper 🌴 (get permissions from devops) (john)
+- Delete old Airbnb style guide fork (which we no longer use) (john)
+- Reevaluate headless chrome as a Phantom replacement (after we merge Yarn PRs) (hussam)
+- Merge Yarn PRs so that we can use the latest version of Node (rob)
+- Evaluate Ava (hussam)
+- Do your homework (everyone)
 
 ## Notes
